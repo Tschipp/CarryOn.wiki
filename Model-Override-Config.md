@@ -7,13 +7,13 @@ modid:block;meta{NBT}->modid:item;meta{nbt}
 
 Both meta and NBT are optional.
 
-Basic Examples:
+Basic Examples:  
 minecraft:furnace->minecraft:dirt  
 minecraft:furnace->minecraft:dirt;1  
 minecraft:log;1->minecraft:stone;2  
 
-Advanced Examples:
-energymod:generator{energy:300}->energymod:battery;1
+Advanced Examples:  
+energymod:generator{energy:300}->energymod:battery;1  
 buildingmod:bricks;1{type="red"}->buildingmod:brick{type="orange"}
 
 
