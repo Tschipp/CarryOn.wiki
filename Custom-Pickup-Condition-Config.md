@@ -1,5 +1,5 @@
 Both Entities and Blocks can have a custom pickup condition when  
-Darkhax' Game Stages is installed. 
+[Darkhax' Game Stages](https://minecraft.curseforge.com/projects/game-stages) is installed. 
 
 **Format:**  
 `modid:blockname;meta(condition)`  
