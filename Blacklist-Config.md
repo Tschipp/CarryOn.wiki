@@ -3,9 +3,13 @@ or even all blocks or entities from a mod, or all blocks or entities with a cert
 These blocks then cannot be picked up by the player anymore, whether they are in  
 Survival or Creative mode.
 
-Examples:  
+**Format:**  
+`modid:blockname`  
+or  
+`modid:entityname`
 
-Blocks:  
+**Examples:**  
+**Blocks:**   
 `minecraft:lit_furnace`  
 This blacklists Minecraft's Lit Furnace
 
@@ -16,7 +20,7 @@ This blacklists every Block from Actually Additions
 This blacklists every Block containing the keyword "creative"
 
 
-Entities:  
+**Entities:**  
 `minecraft:zombie`  
 This blacklists the Zombie  
 
