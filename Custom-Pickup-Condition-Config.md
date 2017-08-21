@@ -1,6 +1,11 @@
 Both Entities and Blocks can have a custom pickup condition when  
 Game Stages is installed. 
 
+Format:  
+`modid:blockname;meta(condition)`  
+or for entities:  
+`modid:entityname(condition)`
+
 Examples:  
 
 `minecraft:mob_spawner(spawner)`  
