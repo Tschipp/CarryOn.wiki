@@ -2,7 +2,6 @@ The model overrides config can be used to manually override models for certain b
 This is especially useful for blocks that change their appearance based on NBT.
 
 Format:  
-`[block-to-override]->[override]`  
 `modid:block;meta{NBT}->(type)modid:item;meta{nbt}`
 
 Meta, NBT and the type are optional.  
