@@ -7,7 +7,6 @@ or for entities:
 `modid:entityname(condition)`
 
 Examples:  
-
 `minecraft:mob_spawner(spawner)`  
 This let's the player pick up a spawner when they have unlocked "spawner".  
 
