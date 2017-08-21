@@ -1,12 +1,12 @@
 Both Entities and Blocks can have a custom pickup condition when  
 Darkhax' Game Stages is installed. 
 
-**Format:  **
+**Format:**  
 `modid:blockname;meta(condition)`  
 or for entities:  
 `modid:entityname(condition)`
 
-**Examples:  **
+**Examples:**  
 `minecraft:mob_spawner(spawner)`  
 This let's the player pick up a spawner when they have unlocked "spawner".  
 
@@ -17,5 +17,5 @@ This let's the player pick up any upwards facing oak logs when they have unlocke
 This let's the player pick up pigs when they have unlocked "bacon"
 
 
-**To unlock a stage, execute the command:  **
+**To unlock a stage, execute the command:**  
 `/gamestage add <playername> <stage>`
