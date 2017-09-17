@@ -11,24 +11,24 @@ or
 **Examples:**  
 **Blocks:**   
 `minecraft:lit_furnace`  
-This blacklists Minecraft's Lit Furnace
+This black/whitelists Minecraft's Lit Furnace
 
 `actuallyadditions:*`  
 This blacklists every Block from Actually Additions
 
 `creative*`  
-This blacklists every Block containing the keyword "creative"
+This black/whitelists every Block containing the keyword "creative"
 
 
 **Entities:**  
 `minecraft:zombie`  
-This blacklists the Zombie  
+This black/whitelists the Zombie  
 
 `minecraft:*`  
-This blacklists every mob from Minecraft  
+This black/whitelists every mob from Minecraft  
 
 `minecart*`  
-This blacklists every entity with the keyword "minecart"  
+This black/whitelists every entity with the keyword "minecart"  
 
 
 
