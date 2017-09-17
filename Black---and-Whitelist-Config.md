@@ -1,4 +1,4 @@
-The Blacklist Config section can be used to blacklist certain blocks, entities
+The Blacklist Config section can be used to blacklist or whitelist certain blocks, entities
 or even all blocks or entities from a mod, or all blocks or entities with a certain keyword.  
 These blocks then cannot be picked up by the player anymore, whether they are in  
 Survival or Creative mode.
