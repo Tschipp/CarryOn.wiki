@@ -183,16 +183,10 @@ These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any 
 	"conditions":
 	{
 		"xp" : "<=3"
-	},
-	"render":
-	{
-		"scale" : "x=3,y=3,z=3",
-		"translation" : "z=-1.5,y=1.1"
 	}
 }
 ```
-In this example, the player can pick up gold blocks, if they have more than 2 levels. When the player picks up the block, the block is scaled to be larger and translated a bit.
-
+In this example, the player can pick up gold blocks, if they have more than 2 levels.
 ```
 {
 	"object": 
