@@ -96,6 +96,16 @@ Likewise, for entities.
 # Conditions
 The Pickup Object specify which scripts apply for which objects. The conditions check, if the player is allowed to carry said object.
 These are all possible conditions:
-* `Achievement`
- A simple string, which symbolizes which achievement must be unlocked.
+* `achievement`  
+ A simple string, which symbolizes which achievement must be unlocked.  
+* `gamemode`  
+ A numeric value, that specifies which gamemode the player must have.  
+* `gamestage`  
+ A string, that corresponds to a [Game Stage](https://minecraft.curseforge.com/projects/game-stages) that must be unlocked. This of course only works if GameStages is actually installed.  
+* `position`  
+ An advanced string, that states the position where the player must stand in the world.   
+* `xp`  
+A numeric value that determines, how many **levels** the player must have.  
+* `scoreboard`  
+A scoreboard score that the player must have.  
 
