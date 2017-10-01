@@ -6,7 +6,7 @@ The scripts are simple json files, that can have any name and must be placed in 
 
 **Contents**   
 * [Pickup Object](https://github.com/Tschipp/CarryOn/wiki/Scripting#pickup-object)  
-* [Block](https://github.com/Tschipp/CarryOn/wiki/Scripting#block)
+     * [Block](https://github.com/Tschipp/CarryOn/wiki/Scripting#block)
 
 
 
