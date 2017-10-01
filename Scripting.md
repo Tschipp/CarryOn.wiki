@@ -12,3 +12,24 @@ The object can either be of type `block` or `entity`.
 Blocks can be specified using `name` for the blockname, `meta` for meta value, `nbt` for any NBT Tags. NBT structure works like vanilla's default [nbt structure](https://minecraft.gamepedia.com/NBT_format).   
 Blocks can also have a `material` type, which can be used to specify a block material. Valid material names here.  
 Blocks can also be matched based on `resistance`, meaning explosion resistance and `hardness`, meaning break time.  
+
+## Entity
+Entites also have a `name` type, which is used to specifiy the name. 
+The `height` and `weight` types can be used to specify dimensions of the entity.
+They can, like blocks, be matched on `nbt`. They can also be matched based on `health`.
+
+## Examples
+This probably sounds very strange, so let's explain with some examples.
+`{
+	"object": 
+	{
+		"block":
+		{
+			"name" : "minecraft:gold_block"		
+		}
+	}
+}`
+This script runs for Minecraft's Gold Block.  
+
+
+
