@@ -65,3 +65,23 @@ These types can be combined in any way.
 }
 ```
 This script runs for any block with a hardness that's greater than or equal to 1, has the material "rock" (like stone, bricks..), has a meta value that's below or equal to 11, and has an NBT tag with two tags, one called "SomeString" and one called "SomeInt". So as you can see, they can get very specific.
+  
+```
+{
+	"object": 
+	{
+		"entity":
+		{
+			"width" : "<=1",
+			"height" : "<1.2",
+			"health" : ">=20",
+			"nbt" : 
+			{
+				"SomeString" : "foo",
+				"SomeInt" : 2
+			}
+		}
+	}
+}
+```
+Likewise, for entities. 
