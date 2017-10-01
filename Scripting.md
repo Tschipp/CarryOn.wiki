@@ -20,7 +20,8 @@ They can, like blocks, be matched on `nbt`. They can also be matched based on `h
 
 ## Examples
 This probably sounds very strange, so let's explain with some examples.
-```{
+```
+{
 	"object": 
 	{
 		"block":
@@ -28,7 +29,8 @@ This probably sounds very strange, so let's explain with some examples.
 			"name" : "minecraft:gold_block"		
 		}
 	}
-}```
+}
+```
 This script runs for Minecraft's Gold Block.  
 
 
