@@ -45,3 +45,23 @@ This script runs for Minecraft's Gold Block.
 }
 ```
 This script runs for **any block** with a hardness value that's **greater than or equal** to 1
+These types can be combined in any way.
+```
+{
+	"object": 
+	{
+		"block":
+		{
+			"hardness" : ">=1",
+			"material" : "rock",
+			"meta" : "<=11",
+			"nbt" : 
+			{
+				"SomeString" : "foo",
+				"SomeInt" : 2
+			}
+		}
+	}
+}
+```
+This script runs for any block with a hardness that's greater than or equal to 1, has the material "rock" (like stone, bricks..), has a meta value that's below or equal to 11, and has an NBT tag with two tags, one called "SomeString" and one called "SomeInt". So as you can see, they can get very specific.
