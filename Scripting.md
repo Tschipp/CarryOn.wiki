@@ -137,4 +137,26 @@ This advanced example uses all possible conditions to determine, if the player s
 # Render
 Render can be used to change every aspect of how the object is rendered.   
 **Important:** Blocks must always be rendered as blocks, and entities must always be rendered as entites!
-
+Possible render options:
+* `name_block`  
+ The name of the block, that will be rendered.  
+* `name_entity`  
+ The name of the entity, that will be rendered.  
+* `meta`  
+ The metadata of the block, that will be rendered (does nothing with entities).  
+* `nbt`   
+ A nbt tag, that the object will be rendered with. Can apply to both entities and blocks.  
+* `translation`  
+ An advanced string, that specifies how the render will be translated.  
+* `rotation`  
+ An advanced string, that specifies how the render will be rotated.  
+* `scale`  
+ An advanced string, that specifies how the render will be scaled.  
+* `rotation_left_arm`  
+ An advanced string, that specifies how the left arm will be rotated.  
+* `rotation_right_arm`  
+ An advanced string, that specifies how the right arm will be rotated.  
+* `render_left_arm`  
+ A boolean (true,false) that specifies, if the left arm should be rendered. If false, the vanilla arm renders.  
+* `render_right_arm`  
+ A boolean (true,false) that specifies, if the right arm should be rendered. If false, the vanilla arm renders.
