@@ -11,6 +11,9 @@ The scripts are simple json files, that can have any name and must be placed in 
      * [Examples](https://github.com/Tschipp/CarryOn/wiki/Scripting#examples)
 * [**Conditions**](https://github.com/Tschipp/CarryOn/wiki/Scripting#conditions)  
      * [Example](https://github.com/Tschipp/CarryOn/wiki/Scripting#example)
+* [**Render**](https://github.com/Tschipp/CarryOn/wiki/Scripting#render)  
+* [**Special Formats**](https://github.com/Tschipp/CarryOn/wiki/Scripting#special-formats)  
+* [**More Examples**](https://github.com/Tschipp/CarryOn/wiki/Scripting#more-examples)  
 
 
 # Pickup Object  
