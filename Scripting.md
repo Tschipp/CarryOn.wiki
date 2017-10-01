@@ -109,3 +109,25 @@ A numeric value that determines, how many **levels** the player must have.
 * `scoreboard`  
 A scoreboard score that the player must have.  
 
+## Example
+```
+{
+	"object": 
+	{
+		"block":
+		{
+			"name" : "minecraft:gold_block"		
+		}
+	},
+	"conditions":
+	{
+		"xp" : "<=3",
+		"achievement" : "achievement.bakeCake",
+		"gamemode" : 0,
+		"gamestage" : "gold_blocks",
+		"scoreboard" : "gold_score=32",
+		"position" : "x=30,y=72,z=125,dx=65,dy=20,dz=200"
+	}
+}
+```
+This advanced example uses all possible conditions to determine, if the player should be able to pick up a gold block. The player will be able, if they have less than or equal to 3 levels, they have unlocked the achievement "bake cake", the are in survival mode, they have unlocked the gamestage "gold_block", have a scoreboard value of exactly 32 for the objective "gold_score" and are situated in a box from x=30,y=72,z=125 to x=95,y=92,z=325. The d-coordinates get added to the base coordinates.
