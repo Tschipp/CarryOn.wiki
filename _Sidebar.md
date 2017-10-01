@@ -1,1 +1,0 @@
-[**Pickup Object**](https://github.com/Tschipp/CarryOn/wiki/Scripting#pickup-object)
