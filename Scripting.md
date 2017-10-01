@@ -160,3 +160,11 @@ Possible render options:
  A boolean (true,false) that specifies, if the left arm should be rendered. If false, the vanilla arm renders.  
 * `render_right_arm`  
  A boolean (true,false) that specifies, if the right arm should be rendered. If false, the vanilla arm renders.
+
+# Special formats
+All tags, that accept numbers (except render's `meta`), accept conditional numbers, like `<=3` "smaller than or equal to 3", `>12` "greater than 12", `=20` "equals 20" and just `20` (also "equals 20).
+
+Some tags ask for more than one number (`position`, `translation`, `rotation`, `scale`, `rotation_left_arm`, and `rotation_right_arm`)
+These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any values can be left out. `position requires` at least one d-value: `x=20,z=20,dx=100,dz=200`. In this example, the y-value is ignored.
+
+# More Examples
