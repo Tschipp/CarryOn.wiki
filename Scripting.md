@@ -171,3 +171,95 @@ Some tags ask for more than one number (`position`, `translation`, `rotation`, `
 These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any values can be left out. `position requires` at least one d-value: `x=20,z=20,dx=100,dz=200`. In this example, the y-value is ignored.
 
 # More Examples
+```
+{
+	"object": 
+	{
+		"block":
+		{
+			"name" : "minecraft:gold_block"		
+		}
+	},
+	"conditions":
+	{
+		"xp" : "<=3"
+	},
+	"render":
+	{
+		"scale" : "x=3,y=3,z=3",
+		"translation" : "z=-1.5,y=1.1"
+	}
+}
+```
+In this example, the player can pick up gold blocks, if they have more than 2 levels. When the player picks up the block, the block is scaled to be larger and translated a bit.
+
+```
+{
+	"object": 
+	{
+		"entity":
+		{
+			"width" : "<=0.5",
+			"height" : "<=1"
+		}
+	},
+	"render":
+	{
+		"translation" : "y=0.7,x=-0.5,z=-0.7",
+		"render_left_arm" : false,
+		"render_right_arm" : false,
+		"scale" : "x=0.5,y=0.5,z=0.5"
+	}
+
+}
+```
+In this example, all smaller entities are scaled down, and placed on the player's shoulder. Arm rendering is also disabled.
+```
+{
+	"object": 
+	{
+		"entity":
+		{
+			"name" : "minecraft:bat"		
+		}
+	},
+	"render":
+	{
+		"name_entity" : "minecraft:ender_dragon",
+		"scale" : "x=0.5,y=0.5,z=0.5",
+		"translation" : "y=-0.1,z=2",
+		"rotation" : "y=180"
+	}
+}
+```
+In this example, the bat render is replaced with the ender dragon, and it's rescaled, translated and rotated a bit.
+
+```
+{
+	"object": 
+	{
+		"block":
+		{
+			"material" : "rock",
+			"hardness" : ">=1.1"
+		}
+	},
+	"conditions":
+	{
+		"gamemode" : "<=1",
+		"position" : "x=212,z=128,dx=200,dz=400",
+		"scoreboard" : "rock_lifter>=20"
+	},
+	"render":
+	{
+		"scale" : "x=3,y=3,z=3",
+		"translation" : "z=-1.5,y=1.1",
+		"block_name" : "minecraft:stone",
+		"meta" : 1
+	}
+}
+```
+This final example pretty much combines everything. It applies to block with material type "rock" and hardness above 1.1.
+The player needs to be gamemode 0 or 1, be standing in a specific part of the world, and have the score "rock_lifter" of at least 20.
+The block then gets enlarged, rescaled and rendered as stone with a meta of 1, meaning granite. 
+Feel free to try any of these scripts.
