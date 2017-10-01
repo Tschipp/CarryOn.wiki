@@ -4,4 +4,6 @@ or you could have custom pickup conditions like XP levels, achievements and even
   
 The scripts are simple json files, that can have any name and must be placed in the config/carryon-scripts folder.  
   
-# Pickup Object
+# Pickup Object  
+The pickup object refers to which objects this script are affected by.
+The object can either be of type `block` or `entity`.
