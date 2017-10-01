@@ -33,5 +33,15 @@ This probably sounds very strange, so let's explain with some examples.
 ```
 This script runs for Minecraft's Gold Block.  
 
-
-
+```
+{
+	"object": 
+	{
+		"block":
+		{
+			"hardness" : ">=1"		
+		}
+	}
+}
+```
+This script runs for **any block** with a hardness value that's **greater than or equal** to 1
