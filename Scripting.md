@@ -5,10 +5,12 @@ or you could have custom pickup conditions like XP levels, achievements and even
 The scripts are simple json files, that can have any name and must be placed in the config/carryon-scripts folder.  
 
 **Contents**   
-* [Pickup Object](https://github.com/Tschipp/CarryOn/wiki/Scripting#pickup-object)  
+* [**Pickup Object**](https://github.com/Tschipp/CarryOn/wiki/Scripting#pickup-object)  
      * [Block](https://github.com/Tschipp/CarryOn/wiki/Scripting#block)
      * [Entity](https://github.com/Tschipp/CarryOn/wiki/Scripting#entity)
      * [Examples](https://github.com/Tschipp/CarryOn/wiki/Scripting#examples)
+* [**Conditions**](https://github.com/Tschipp/CarryOn/wiki/Scripting#conditions)  
+     * [Example](https://github.com/Tschipp/CarryOn/wiki/Scripting#example)
 
 
 # Pickup Object  
