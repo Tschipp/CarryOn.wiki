@@ -92,3 +92,10 @@ This script runs for any block with a hardness that's greater than or equal to 1
 }
 ```
 Likewise, for entities. 
+
+# Conditions
+The Pickup Object specify which scripts apply for which objects. The conditions check, if the player is allowed to carry said object.
+These are all possible conditions:
+* `Achievement`
+ A simple string, which symbolizes which achievement must be unlocked.
+
