@@ -22,7 +22,7 @@ The object can either be of type `block` or `entity`.
 
 ## Block
 Blocks can be specified using `name` for the blockname, `meta` for meta value, `nbt` for any NBT Tags. NBT structure works like vanilla's default [nbt structure](https://minecraft.gamepedia.com/NBT_format).   
-Blocks can also have a `material` type, which can be used to specify a block material. Valid material names here.  
+Blocks can also have a `material` type, which can be used to specify a block material. Valid material names [here](https://pastebin.com/ZR0WRMCy).  
 Blocks can also be matched based on `resistance`, meaning explosion resistance and `hardness`, meaning break time.  
 
 ## Entity
