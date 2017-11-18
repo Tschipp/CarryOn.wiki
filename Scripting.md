@@ -113,6 +113,8 @@ These are all possible conditions:
 A numeric value that determines, how many **levels** the player must have.  
 * `scoreboard`  
 A scoreboard score that the player must have.  
+* `effects`
+A series of potion effects that the player must have.
 
 ## Example
 ```
@@ -182,11 +184,12 @@ These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any 
 	},
 	"conditions":
 	{
-		"xp" : "<=3"
+		"xp" : "<=3",
+                "effects" : "minecraft:strength#1"
 	}
 }
 ```
-In this example, the player can pick up gold blocks, if they have more than 2 levels.
+In this example, the player can pick up gold blocks, if they have more than 2 levels and strength **II** is active.
 ```
 {
 	"object": 
