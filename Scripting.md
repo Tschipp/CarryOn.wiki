@@ -245,7 +245,8 @@ In this example, the bat render is replaced with the ender dragon, and it's resc
 	{
 		"gamemode" : "<=1",
 		"position" : "x=212,z=128,dx=200,dz=400",
-		"scoreboard" : "rock_lifter>=20"
+		"scoreboard" : "rock_lifter>=20",
+                "effects" : "minecraft:night_vision#0,minecraft:speed#2"
 	},
 	"render":
 	{
@@ -257,6 +258,6 @@ In this example, the bat render is replaced with the ender dragon, and it's resc
 }
 ```
 This final example pretty much combines everything. It applies to block with material type "rock" and hardness above 1.1.
-The player needs to be gamemode 0 or 1, be standing in a specific part of the world, and have the score "rock_lifter" of at least 20.
+The player needs to be gamemode 0 or 1, be standing in a specific part of the world, and have the score "rock_lifter" of at least 20. They also need to have Night vision I and Speed III
 The block then gets enlarged, rescaled and rendered as stone with a meta of 1, meaning granite. 
 Feel free to try any of these scripts.
