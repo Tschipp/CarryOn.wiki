@@ -113,7 +113,7 @@ These are all possible conditions:
 A numeric value that determines, how many **levels** the player must have.  
 * `scoreboard`  
 A scoreboard score that the player must have.  
-* `effects`
+* `effects`   
 A series of potion effects that the player must have.
 
 ## Example
