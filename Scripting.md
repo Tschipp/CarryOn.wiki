@@ -43,10 +43,10 @@ This probably sounds very strange, so let's explain with some examples.
 		}
 	}
 }
-```json
+```
 This script runs for Minecraft's Gold Block.  
 
-```
+```json
 {
 	"object": 
 	{
@@ -243,7 +243,6 @@ In this example, all smaller entities are scaled down, and placed on the player'
 }
 ```
 In this example, the bat render is replaced with the ender dragon, and it's rescaled, translated and rotated a bit.
-
 ```json
 {
 	"object":
@@ -262,7 +261,6 @@ In this example, the bat render is replaced with the ender dragon, and it's resc
 }
 ```
 In this example, the player gets hur once when they pick up the cactus, when they are carrying they spam the /me command and when they place it down, they execute the /say command.
-
 ```json
 {
 	"object": 
