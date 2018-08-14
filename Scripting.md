@@ -166,6 +166,18 @@ Possible render options:
 * `render_right_arm`  
  A boolean (true,false) that specifies, if the right arm should be rendered. If false, the vanilla arm renders.
 
+# Effects
+You can make scripts execute any command.
+Possible effects:
+* `commandPickup`  
+ This command gets executed once, when the player picks up the object.  
+* `commandLoop`  
+ This command gets executed every tick while the player is carrying the object.
+* `commandPlace`  
+ This command gets exectued once, when the player places the object.
+
+All commands get executed as the player at the position of the player.
+
 # Special formats
 All tags, that accept numbers (except render's `meta`), accept conditional numbers, like `<=3` "smaller than or equal to 3", `>12` "greater than 12", `=20` "equals 20" and just `20` (also "equals 20).
 
