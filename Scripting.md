@@ -11,7 +11,8 @@ The scripts are simple json files, that can have any name and must be placed in 
      * [Examples](https://github.com/Tschipp/CarryOn/wiki/Scripting#examples)
 * [**Conditions**](https://github.com/Tschipp/CarryOn/wiki/Scripting#conditions)  
      * [Example](https://github.com/Tschipp/CarryOn/wiki/Scripting#example)
-* [**Render**](https://github.com/Tschipp/CarryOn/wiki/Scripting#render)  
+* [**Render**](https://github.com/Tschipp/CarryOn/wiki/Scripting#render)
+* [**Effects**](https://github.com/Tschipp/CarryOn/wiki/Scripting#effects)  
 * [**Special Formats**](https://github.com/Tschipp/CarryOn/wiki/Scripting#special-formats)  
 * [**More Examples**](https://github.com/Tschipp/CarryOn/wiki/Scripting#more-examples)  
 
@@ -32,7 +33,7 @@ They can, like blocks, be matched on `nbt`. They can also be matched based on `h
 
 ## Examples
 This probably sounds very strange, so let's explain with some examples.
-```
+```json
 {
 	"object": 
 	{
@@ -42,7 +43,7 @@ This probably sounds very strange, so let's explain with some examples.
 		}
 	}
 }
-```
+```json
 This script runs for Minecraft's Gold Block.  
 
 ```
@@ -58,7 +59,7 @@ This script runs for Minecraft's Gold Block.
 ```
 This script runs for **any block** with a hardness value that's **greater than or equal** to 1
 These types can be combined in any way.
-```
+```json
 {
 	"object": 
 	{
@@ -78,7 +79,7 @@ These types can be combined in any way.
 ```
 This script runs for any block with a hardness that's greater than or equal to 1, has the material "rock" (like stone, bricks..), has a meta value that's below or equal to 11, and has an NBT tag with two tags, one called "SomeString" and one called "SomeInt". So as you can see, they can get very specific.
   
-```
+```json
 {
 	"object": 
 	{
@@ -117,7 +118,7 @@ A scoreboard score that the player must have.
 A series of potion effects that the player must have.
 
 ## Example
-```
+```json
 {
 	"object": 
 	{
@@ -202,7 +203,7 @@ These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any 
 }
 ```
 In this example, the player can pick up gold blocks, if they have more than 2 levels and strength **II** is active.
-```
+```json
 {
 	"object": 
 	{
@@ -223,7 +224,7 @@ In this example, the player can pick up gold blocks, if they have more than 2 le
 }
 ```
 In this example, all smaller entities are scaled down, and placed on the player's shoulder. Arm rendering is also disabled.
-```
+```json
 {
 	"object": 
 	{
@@ -243,7 +244,26 @@ In this example, all smaller entities are scaled down, and placed on the player'
 ```
 In this example, the bat render is replaced with the ender dragon, and it's rescaled, translated and rotated a bit.
 
+```json
+{
+	"object":
+	{
+		"block":
+		{
+			"name" : "minecraft:cactus"
+		}
+	},
+	"effects":
+	{
+		"commandPickup" : "/effect @p minecraft:instant_damage 1 0",
+		"commandLoop" : "/me is carrying a cactus!",
+		"commandPlace" : "/say @p placed the cactus!"
+	}
+}
 ```
+In this example, the player gets hur once when they pick up the cactus, when they are carrying they spam the /me command and when they place it down, they execute the /say command.
+
+```json
 {
 	"object": 
 	{
@@ -268,7 +288,7 @@ In this example, the bat render is replaced with the ender dragon, and it's resc
 		"meta" : 1
 	}
 }
-```
+```json
 This final example pretty much combines everything. It applies to block with material type "rock" and hardness above 1.1.
 The player needs to be gamemode 0 or 1, be standing in a specific part of the world, and have the score "rock_lifter" of at least 20. They also need to have Night vision I and Speed III
 The block then gets enlarged, rescaled and rendered as stone with a meta of 1, meaning granite. 
