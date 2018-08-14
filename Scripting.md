@@ -173,7 +173,7 @@ Some tags ask for more than one number (`position`, `translation`, `rotation`, `
 These numbers must come in a format like: `x=20,y=40,z=422` or `x=12,z=34`. Any values can be left out. `position requires` at least one d-value: `x=20,z=20,dx=100,dz=200`. In this example, the y-value is ignored.
 
 # More Examples
-```
+```json
 {
 	"object": 
 	{
