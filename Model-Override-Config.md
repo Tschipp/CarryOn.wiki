@@ -12,8 +12,12 @@ The type defaults to "item".
 `minecraft:furnace->minecraft:dirt;1`  
 `minecraft:log;1->minecraft:stone;2`   
 `minecraft:hopper->(block)minecraft:hopper`   
-`minecraft:flower->(item)minecraft:flower`  
- 
+`minecraft:flower->(item)minecraft:flower`
+
+_Note: Since metadata was removed in 1.13, the config takes block state strings like this:_  
+`minecraft:oak_log[axis=x]`
+_If you were to use blockstates and nbt (which is highly unlikely) you would do something like this:_
+`energymod:generator[facing=north]{energy:300}`
 
 **Advanced Examples:**  
 `energymod:generator{energy:300}->energymod:battery;1`  
