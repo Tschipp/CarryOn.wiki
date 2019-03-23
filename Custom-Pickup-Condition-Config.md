@@ -1,8 +1,13 @@
 Both Entities and Blocks can have a custom pickup condition when  
 [Darkhax' Game Stages](https://minecraft.curseforge.com/projects/game-stages) is installed. 
 
-**Format:**  
-`modid:blockname;meta(condition)`  
+**Format:**
+(Pre 1.13)  
+`modid:blockname;meta(condition)`
+
+(1.13)
+`modid:blockname[blockstatedata](condition)`
+
 or for entities:  
 `modid:entityname(condition)`
 
