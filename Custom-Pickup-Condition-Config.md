@@ -3,14 +3,14 @@ Both Entities and Blocks can have a custom pickup condition when
 
 **Format:**
 (Pre 1.13)  
-`modid:blockname;meta(condition)`
+`modid:blockname;meta(condition)`  
+  
+(1.13)  
+`modid:blockname[blockstatedata](condition)`  
 
-(1.13)
-`modid:blockname[blockstatedata](condition)`
-
-or for entities:  
-`modid:entityname(condition)`
-
+or for entities:    
+`modid:entityname(condition)`  
+  
 **Basic Examples:**  
 `minecraft:mob_spawner(spawner)`  
 This lets the player pick up a spawner when they have unlocked "spawner".  
