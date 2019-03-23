@@ -39,7 +39,7 @@ For that reason, I have added support for IMC.
 `FMLInterModComms.sendMessage("carryon", "addModelOverride", "minecraft:hopper->(block)minecraft:hopper");`
 
 ### In 1.13:
-`InterModComms.sendTo("carryon", "blacklistBlock", () -> "minecraft:stone");
-`InterModComms.sendTo("carryon", "whitelistEntity", () -> "minecraft:zombie");
-`InterModComms.sendTo("carryon", "addModelOverride", () -> "minecraft:hopper->(block)minecraft:hopper");
+`InterModComms.sendTo("carryon", "blacklistBlock", () -> "minecraft:stone");`
+`InterModComms.sendTo("carryon", "whitelistEntity", () -> "minecraft:zombie");`
+`InterModComms.sendTo("carryon", "addModelOverride", () -> "minecraft:hopper->(block)minecraft:hopper");`
 
