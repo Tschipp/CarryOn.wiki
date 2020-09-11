@@ -256,9 +256,9 @@ In this example, the bat render is replaced with the ender dragon, and it's resc
 	},
 	"effects":
 	{
-		"commandPickup" : "/effect @p minecraft:instant_damage 1 0",
-		"commandLoop" : "/me is carrying a cactus!",
-		"commandPlace" : "/say @p placed the cactus!"
+		"commandPickup" : "effect give @p minecraft:instant_damage 1 0",
+		"commandLoop" : "me is carrying a cactus!",
+		"commandPlace" : "say @p placed the cactus!"
 	}
 }
 ```
