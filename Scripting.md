@@ -2,7 +2,9 @@ Scripting is an advanced method that can be used for many different things.
 You could for example make a script that renders all small entities on your shoulders instead of in your hands,  
 or you could have custom pickup conditions like XP levels, achievements and even positioning in the world.
   
-The scripts are simple json files, that can have any name and must be placed in the config/carryon-scripts folder.  
+**For versions < 1.16:** The scripts are simple json files, that can have any name and must be placed in the config/carryon-scripts/ folder.  
+**For 1.16+:** The scripts are simple json files, that can have any name and must be placed in a custom datapack. Inside the datapack, they are located at carryon/scripts/. You can find out about datapacks on the Minecraft Wiki.
+
 
 **Content:**   
 * [**Pickup Object**](https://github.com/Tschipp/CarryOn/wiki/Scripting#pickup-object)  
