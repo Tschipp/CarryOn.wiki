@@ -104,7 +104,7 @@ Likewise, for entities.
 # Conditions
 The Pickup Object specify which scripts apply for which objects. The conditions check, if the player is allowed to carry said object.
 These are all possible conditions:
-* `achievement`  
+* `advancement`  (called `achievement` in versions < 1.12)
  A simple string, which symbolizes which achievement must be unlocked.  
 * `gamemode`  
  A numeric value, that specifies which gamemode the player must have.  
@@ -132,7 +132,7 @@ A series of potion effects that the player must have.
 	"conditions":
 	{
 		"xp" : "<=3",
-		"achievement" : "achievement.bakeCake",
+		"advancement" : "minecraft:bake_cake",
 		"gamemode" : 0,
 		"gamestage" : "gold_blocks",
 		"scoreboard" : "gold_score=32",
