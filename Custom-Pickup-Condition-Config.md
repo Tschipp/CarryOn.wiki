@@ -5,7 +5,7 @@ Both Entities and Blocks can have a custom pickup condition when
 (Pre 1.13)  
 `modid:blockname;meta(condition)`  
   
-(1.13)  
+(Post 1.13)  
 `modid:blockname[blockstatedata](condition)`  
 
 or for entities:    
