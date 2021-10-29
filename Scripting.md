@@ -3,7 +3,7 @@ You could for example make a script that renders all small entities on your shou
 or you could have custom pickup conditions like XP levels, achievements and even positioning in the world.
   
 **For versions < 1.16:** The scripts are simple json files, that can have any name and must be placed in the config/carryon-scripts/ folder.  
-**For 1.16+:** The scripts are simple json files, that can have any name and must be placed in a custom datapack. Inside the datapack, they are located at carryon/scripts/. You can find out about datapacks on the Minecraft Wiki.
+**For 1.16+:** The scripts are simple json files, that can have any name and must be placed in a custom datapack. Inside the datapack, they are located at carryon/scripts/. This means, that if we made a datapack called `myname`, this would be the path for scripts: `datapacks/myname/data/myname/carryon/scripts`. You can find out about datapacks on the Minecraft Wiki. You also need to include files like the pack.mcmeta.
 
 
 **Content:**   
