@@ -5,6 +5,9 @@ This is especially useful for blocks that change their appearance based on NBT.
 `modid:block;meta{NBT}->(type)modid:item;meta{nbt}`  
 **1.13+:**  
 `modid:block[properties]{NBT}->(type)modid:item{nbt}`
+**1.19.2+:**
+`modid:block[properties]{NBT}->(item)modid:item{nbt}` or `modid:block[properties]{NBT}->(block)modid:block[properties]`
+
 
 Meta, NBT and the type are optional.  
 The type defaults to "item".  
