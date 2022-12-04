@@ -4,7 +4,7 @@ This is especially useful for blocks that change their appearance based on NBT.
 **Format (Pre 1.13):**  
 `modid:block;meta{NBT}->(type)modid:item;meta{nbt}`  
 **1.13+:**  
-`modid:block[properties]{NBT}->(type)modid:name[properties]{nbt}`
+`modid:block[properties]{NBT}->(type)modid:item{nbt}`
 
 Meta, NBT and the type are optional.  
 The type defaults to "item".  
