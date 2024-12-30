@@ -30,6 +30,10 @@ This black/whitelists every mob from Minecraft
 `minecart*`  
 This black/whitelists every entity with the keyword "minecart"  
 
+**Tags:**  
+You can black/whitelist tags by prepending a `#` in front of the tag name, like:  
+`#c:relocation_not_supported`  
+`#neoforge:immovable`
 
 
 
