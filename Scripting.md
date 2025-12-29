@@ -15,6 +15,7 @@ or you could have custom pickup conditions like XP levels, achievements and even
      * [Example](https://github.com/Tschipp/CarryOn/wiki/Scripting#example)
 * [**Render**](https://github.com/Tschipp/CarryOn/wiki/Scripting#render)
 * [**Effects**](https://github.com/Tschipp/CarryOn/wiki/Scripting#effects)  
+* [**Override Checks**](https://github.com/Tschipp/CarryOn/wiki/Scripting#override-checks)  
 * [**Special Formats**](https://github.com/Tschipp/CarryOn/wiki/Scripting#special-formats)  
 * [**More Examples**](https://github.com/Tschipp/CarryOn/wiki/Scripting#more-examples)  
 
@@ -180,6 +181,37 @@ Possible effects:
  This command gets exectued once, when the player places the object.
 
 All commands get executed as the player at the position of the player.
+
+# Override Checks (1.21.1+)  
+Sometimes you might want to allow pickup of a block or entity regardless of if certain attributes like unbreakability, the config option `pickupAllBlock` is set or a mob is a hostile mob or a grown up baby.   
+In the root structure, if you set `override_checks` to `true`, it will allow the pickup of the block / entity, even if some of the non-relevant config conditions are met. Example:
+```json
+{
+    "object" : {
+        "block" : {
+            "name" : "minecraft:bedrock"
+        }
+    },
+    "override_checks" : true
+}
+```
+This script would allow bedrock to be picked up (even in survival mode), even though the config option `pickupUnbreakableBlocks` might be false (we might not want all unbreakable blocks to be able to be picked up, but bedrock in particular).
+Similarly for hostile mobs:
+```json
+{
+    "object" : {
+        "entity" : {
+            "name" : "minecraft:zombie"
+        }
+    },
+    "override_checks" : true,
+    "conditions" : {
+        "xp" : "3"
+    }
+
+}
+```
+You can still combine the `override_checks` flag with other conditions, which still need to be fulfilled in order for the script to apply. This script would allow any players that have XP level exactly 3 to pick up Zombies.  
 
 # Special formats
 All tags, that accept numbers (except render's `meta`), accept conditional numbers, like `<=3` "less than or equal to 3", `>12` "greater than 12", `=20` "equals 20" and just `20` (also "equals 20).
