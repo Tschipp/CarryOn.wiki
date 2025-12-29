@@ -15,7 +15,7 @@ or you could have custom pickup conditions like XP levels, achievements and even
      * [Example](https://github.com/Tschipp/CarryOn/wiki/Scripting#example)
 * [**Render**](https://github.com/Tschipp/CarryOn/wiki/Scripting#render)
 * [**Effects**](https://github.com/Tschipp/CarryOn/wiki/Scripting#effects)  
-* [**Override Checks**](https://github.com/Tschipp/CarryOn/wiki/Scripting#override-checks)  
+* [**Override Checks**](https://github.com/Tschipp/CarryOn/wiki/Scripting#override-checks-1211)  
 * [**Special Formats**](https://github.com/Tschipp/CarryOn/wiki/Scripting#special-formats)  
 * [**More Examples**](https://github.com/Tschipp/CarryOn/wiki/Scripting#more-examples)  
 
