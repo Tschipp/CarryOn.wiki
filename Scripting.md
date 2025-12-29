@@ -212,6 +212,7 @@ Similarly for hostile mobs:
 }
 ```
 You can still combine the `override_checks` flag with other conditions, which still need to be fulfilled in order for the script to apply. This script would allow any players that have XP level exactly 3 to pick up Zombies.  
+**Important:** Important built-in conditions like Black/Whitelist, any modded checks, Custom Pickup Conditions can not be overriden. This is because they are often considered gamebreaking if removed. Additionally, any locks on chests or owners of pet entities will still be respected and also cannot be skipped.
 
 # Special formats
 All tags, that accept numbers (except render's `meta`), accept conditional numbers, like `<=3` "less than or equal to 3", `>12` "greater than 12", `=20` "equals 20" and just `20` (also "equals 20).
